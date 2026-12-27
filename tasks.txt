@@ -1,0 +1,2 @@
+"Learn Python lists",
+"Finish the to-do app"
